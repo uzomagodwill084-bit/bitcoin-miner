@@ -1,0 +1,2 @@
+# bitcoin-miner
+3.8.6
